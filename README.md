@@ -10,7 +10,9 @@ An end-to-end Machine Learning project that predicts the probability of credit c
 
 ## Live Demo
 
-Coming soon — deployment on Streamlit Community Cloud.
+## Live Demo
+
+[Open Credit Card Default Prediction App](https://credit-card-default-prediction-br6fxtbaseafyixm4icryc.streamlit.app/)
 
 ## Project Overview
 
