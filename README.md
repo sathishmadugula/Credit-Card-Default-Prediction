@@ -10,10 +10,7 @@ An end-to-end Machine Learning project that predicts the probability of credit c
 
 ## Live Demo
 
-## Live Demo
-
 [Open Credit Card Default Prediction App](https://credit-card-default-prediction-br6fxtbaseafyixm4icryc.streamlit.app/)
-
 ## Project Overview
 
 Credit card payment defaults create financial risks for banks and financial institutions. This project explores how machine learning can help identify customers who may be at risk of defaulting on their next month's payment.
